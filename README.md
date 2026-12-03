@@ -156,6 +156,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Satya1296/Leetcode-solutions/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [2317-maximum-xor-after-operations](https://github.com/Satya1296/Leetcode-solutions/tree/main/2317-maximum-xor-after-operations/) | Medium |
 | [2506-count-pairs-of-similar-strings](https://github.com/Satya1296/Leetcode-solutions/tree/main/2506-count-pairs-of-similar-strings/) | Easy |
+| [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/Satya1296/Leetcode-solutions/tree/main/2546-apply-bitwise-operations-to-make-strings-equal/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Satya1296/Leetcode-solutions/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2683-neighboring-bitwise-xor](https://github.com/Satya1296/Leetcode-solutions/tree/main/2683-neighboring-bitwise-xor/) | Medium |
 | [2932-maximum-strong-pair-xor-i](https://github.com/Satya1296/Leetcode-solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
@@ -312,6 +313,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2451-odd-string-difference](https://github.com/Satya1296/Leetcode-solutions/tree/main/2451-odd-string-difference/) | Easy |
 | [2506-count-pairs-of-similar-strings](https://github.com/Satya1296/Leetcode-solutions/tree/main/2506-count-pairs-of-similar-strings/) | Easy |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/Satya1296/Leetcode-solutions/tree/main/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
+| [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/Satya1296/Leetcode-solutions/tree/main/2546-apply-bitwise-operations-to-make-strings-equal/) | Medium |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Satya1296/Leetcode-solutions/tree/main/2559-count-vowel-strings-in-ranges/) | Medium |
 | [2716-minimize-string-length](https://github.com/Satya1296/Leetcode-solutions/tree/main/2716-minimize-string-length/) | Easy |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Satya1296/Leetcode-solutions/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
